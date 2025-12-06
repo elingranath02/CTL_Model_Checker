@@ -152,8 +152,7 @@ run_all_tests(ProgramToTest) :-
 'invalid965.txt','invalid966.txt','invalid970.txt','invalid974.txt','invalid976.txt',
 'invalid977.txt','invalid979.txt','invalid980.txt','invalid983.txt','invalid984.txt',
 'invalid989.txt','invalid990.txt','invalid991.txt','invalid993.txt','invalid995.txt',
-'invalid996.txt','invalid997.txt','invalid998.txt']),
-    halt.
+'invalid996.txt','invalid997.txt','invalid998.txt']).
     
 all_valid_ok([]).
 all_valid_ok([Test | Remaining]) :-
