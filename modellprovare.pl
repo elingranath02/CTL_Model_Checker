@@ -25,10 +25,12 @@ check(_, L, S, U, X) :-
 check(_, L, S, U, neg(X)) :-
     member([S, Atoms], L),
     \+ member(X, Atoms).
+
 % And
 check(T, L, S, U, and(F,G)) :-
     check(T, L, S, [], F),
     check(T, L, S, [], G).
+    
 % Or
 check(T, L, S, U, or(F,G)) :-
     check(T, L, S, [], F);
@@ -45,7 +47,7 @@ check(T, L, S, U, ex(F)) :-
     member(S1, Successors),
     check(T, L, S1, [], F).
     
-% AG1 base case
+% AG1
 check(T, L, S, U, ag(F)) :-
     member(S, U).
 
@@ -56,7 +58,7 @@ check(T, L, S, U, ag(F)) :-
     member([S, Successors], T),
     forall(member(S1, Successors), check(T, L, S1, [S|U], ag(F))).
 
-% EG1 base case
+% EG1
 check(T, L, S, U, eg(F)) :-
     member(S, U).
 
