@@ -1,0 +1,28 @@
+[[idle, [select_program]],
+[select_program, [idle, fill_quick, fill_normal]],
+[fill_quick, [wash_quick]],
+[wash_quick, [rinse_quick]],
+[rinse_quick, [done]],
+[fill_normal, [wash_normal]],
+[wash_normal, [rinse_normal]],
+[rinse_normal, [dry]],
+[dry, [done]],
+[done, idle]
+].
+
+
+[[idle, [entry]],
+[select_program, [active]],
+[fill_quick, [active, quick_selected, filling]],
+[wash_quick, [active, quick_selected, washing]],
+[rinse_quick, [active, quick_selected, rinsing]],
+[done, [done]],
+[fill_normal, [active, normal_selected, filling]],
+[wash_normal, [active, normal_selected, washing]],
+[rinse_normal, [active, normal_selected, rinsing]],
+[dry, [active, drying]]
+].
+
+idle.
+
+ag(or(ax(active), active)).
