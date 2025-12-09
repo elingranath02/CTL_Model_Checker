@@ -25,4 +25,4 @@
 
 idle.
 
-ag(or(ax(active), active)).
+ag(ef(and(washing, rinsing))).
