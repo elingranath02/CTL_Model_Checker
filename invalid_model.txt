@@ -7,7 +7,7 @@
 [wash_normal, [rinse_normal]],
 [rinse_normal, [dry]],
 [dry, [done]],
-[done, idle]
+[done, [idle]]
 ].
 
 
